@@ -29,3 +29,26 @@ Smart-Cinema-System/
 ├── bookings.txt               # Saved booking records
 ├── last_id.txt                # Tracks the last assigned ID
 └── CS A - FinalProject .pdf   # Project documentation / specification
+```
+
+## Getting Started
+
+### Prerequisites
+- Python 3.x
+
+### Running the Project
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/aurora-llin/Smart-Cinema-System.git](https://github.com/aurora-llin/Smart-Cinema-System.git)
+   cd Smart-Cinema-System
+   ```
+2. Run the main program:
+   ```bash
+   python main.py
+   ```
+
+> **Note:** Make sure `layouts/`, `movies.txt`, `bookings.txt`, and `last_id.txt` remain in the same directory as `main.py` so the program can read and update records properly.
+
+## Project Details
+- **Language:** Python (100%)
+- **Documentation:** See `CS A - FinalProject .pdf` in the repository for full project details and specifications.
